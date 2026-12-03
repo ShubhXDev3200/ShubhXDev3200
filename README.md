@@ -30,6 +30,11 @@ Retrieval-augmented generation pipeline with an automated validation layer that 
 
 > `Python` · `LangChain` · `LangGraph` · `Embeddings` · `Vector Database`
 
+### [Telco Customer Churn Analytics](https://github.com/ShubhXDev3200/telco-churn-analytics)
+Analyzed 7,043 customers and found that month-to-month fiber customers paying by electronic check accounted for 49% of monthly charges lost to churn. A one-command pipeline rebuilds the [dashboard](https://shubhxdev3200.github.io/telco-churn-analytics/) from raw data and runs 180 dbt tests.
+
+> `SQL` · `Python` · `dbt` · `DuckDB` · `Docker`
+
 ---
 
 ## Stack
