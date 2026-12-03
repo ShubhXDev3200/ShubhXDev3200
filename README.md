@@ -1,52 +1,28 @@
 # Shubham Chaudhary
 
-Software engineer focused on backend systems, applied AI, and low-level graphics programming.
-
-B.Tech Computer Science Engineering student at Parul Institute of Technology (2023 - 2027), based in Vadodara, India. Currently seeking Software Engineering roles.
+I'm a B.Tech Computer Science Engineering student at Parul Institute of Technology (2023–2027), based in Vadodara, India, and looking for **Data Analyst roles**. I use SQL and Python to answer business questions, build dashboards, and check that the numbers agree with the source data.
 
 [Portfolio](https://shubhamchaudhary3200.vercel.app) · [Email](mailto:chaudharyshubham1020@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shubhamchaudharyme)
 
----
+## Featured project · Telco customer churn
 
-## Projects
+**Which customers should a retention team contact first?** I analyzed 7,043 customers in the IBM Telco sample. Overall, 1,869 customers churned (26.54%). Their monthly bills totaled $139,130.85.
 
-### [Luna – Offline Voice Assistant for Windows](https://github.com/ShubhXDev3200/luna)
-Privacy-first, hands-free voice assistant that runs locally on Windows. Offline wake word detection ("Hey Luna"), speech-to-text, and text-to-speech, with a fast local router that handles common commands without any LLM call. Controls apps and the browser by voice, executes validated multi-step tasks through an allowlist-only agent planner, and can describe or locate things on screen on demand. Supports follow-up conversation without repeating the wake word, instant cancellation, a system tray UI, and a packaged Windows executable.
+Among month-to-month fiber customers paying by electronic check, **789 of 1,307 churned (60.37%)**. The 518 who stayed accounted for **$45,666.60 in monthly charges**. I recommended testing a voluntary one-year contract offer with this group and comparing retained revenue after incentive costs against a control group.
 
-> `Python` · `faster-whisper` · `Vosk` · `Playwright` · `pyttsx3` · `PyInstaller` · `React`
+I built the dashboard on SQL models in DuckDB and dbt. One Docker command rebuilds it from the raw CSV. The pipeline runs 180 dbt tests, including checks that all customer rows reach staging and that lost revenue agrees with the staged customer records.
 
-### [Face Recognition System](https://github.com/ShubhXDev3200/Face-Recognition)
-Real-time face enrollment and recognition using CNN-based embeddings, with a database-backed record system for identity matching. Approximately 95% recognition accuracy on the test set.
+[**Explore the live dashboard**](https://shubhxdev3200.github.io/telco-churn-analytics/) · [View the SQL models and project README](https://github.com/ShubhXDev3200/telco-churn-analytics)
 
-> `Python` · `OpenCV` · `CNN` · `NumPy` · `SQLite`
+## Analytics skills
 
-### [ATLAS – Multi-Agent AI System](https://github.com/ShubhXDev3200/AtlasAgent)
-Multi-agent orchestration platform that routes requests across Chat, RAG, Gmail, and Coding agents through a central orchestrator. Includes a two-stage code generation and review pipeline (Code Generation and Code Critic agents), RAG retrieval backed by ChromaDB, PostgreSQL, and Redis caching, JWT-secured APIs, and support for both cloud and local (Ollama) LLM inference.
+- **Analysis** — customer segmentation, churn rates, revenue analysis, and dashboard reporting
+- **SQL and databases** — DuckDB, PostgreSQL, MySQL, and SQLite
+- **Building repeatable reports** — Python, dbt, data quality tests, Docker, and Git
 
-> `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `ChromaDB` · `JWT` · `Ollama`
+## Other projects
 
-### [Self-Healing RAG Pipeline](https://github.com/ShubhXDev3200/REPO-NAME)
-Retrieval-augmented generation pipeline with an automated validation layer that detects poor or irrelevant retrievals and triggers self-correction, improving answer accuracy without manual intervention.
-
-> `Python` · `LangChain` · `LangGraph` · `Embeddings` · `Vector Database`
-
----
-
-## Stack
-
-```txt
-Languages     Python · C++ · C · SQL · JavaScript
-Backend       FastAPI · JWT · REST APIs
-Databases     PostgreSQL · MySQL · MongoDB · Redis · SQLite
-AI / ML       RAG · LangChain · LangGraph · ChromaDB · OpenCV · Ollama · faster-whisper
-Frontend      React · Vite · Tailwind CSS
-Tooling       Git · GitHub · Linux · Playwright · PyInstaller · VS Code
-```
-
----
-
-## Currently
-
-- Building voice-driven, multi-agent systems and retrieval pipelines with measurable reliability
-- Strengthening data structures, algorithms, and system design fundamentals
-- Looking for a Software Engineering role on real-world software products
+- **Luna** is an offline Windows voice assistant that handles common commands locally and can operate apps and the browser by voice. [Luna repository](https://github.com/ShubhXDev3200/luna)
+- **Face Recognition System** uses Python, OpenCV, and SQLite to enroll faces and match them against stored records. [Face Recognition repository](https://github.com/ShubhXDev3200/Face-Recognition)
+- **ATLAS** routes requests between chat, document retrieval, email, and coding agents. Its retrieval system uses ChromaDB, PostgreSQL, and Redis. [ATLAS repository](https://github.com/ShubhXDev3200/AtlasAgent)
+- **Self-Healing RAG Pipeline** checks whether retrieved documents are relevant and retries retrieval when the results are poor.
