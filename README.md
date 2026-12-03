@@ -40,6 +40,8 @@ Analyzed 7,043 customers and found that month-to-month fiber customers paying by
 ## Stack
 
 ```txt
+Security      Nmap · zmap · Angry IP Scanner · WireShark · Eattercap
+Tools
 Languages     Python · C++ · C · SQL · JavaScript
 Backend       FastAPI · JWT · REST APIs
 Databases     PostgreSQL · MySQL · MongoDB · Redis · SQLite
