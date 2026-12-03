@@ -1,8 +1,8 @@
 # Shubham Chaudhary
 
-Software engineer focused on backend systems, applied AI, and low-level graphics programming.
+Software engineer and aspiring data analyst with a focus on backend systems and applied AI. I build data-driven tools, from ML pipelines to analytics dashboards.
 
-B.Tech Computer Science Engineering student at Parul Institute of Technology (2023 - 2027), based in Vadodara, India. Currently seeking Software Engineering roles.
+B.Tech Computer Science Engineering student at Parul Institute of Technology (2023 – 2027), based in Vadodara, India. Currently seeking Software Engineer and Data Analyst roles.
 
 [Portfolio](https://shubhamchaudhary3200.vercel.app) · [Email](mailto:chaudharyshubham1020@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shubhamchaudharyme)
 
