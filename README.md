@@ -25,7 +25,7 @@ Multi-agent orchestration platform that routes requests across Chat, RAG, Gmail,
 
 > `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `ChromaDB` · `JWT` · `Ollama`
 
-### Self-Healing RAG Pipeline
+### [Self-Healing RAG Pipeline][https://github.com/ShubhXDev3200/self-healing-rag]
 Retrieval-augmented generation pipeline with an automated validation layer that detects poor or irrelevant retrievals and triggers self-correction, improving answer accuracy without manual intervention.
 
 > `Python` · `LangChain` · `LangGraph` · `Embeddings` · `Vector Database`
