@@ -4,7 +4,7 @@ Software engineer and aspiring data analyst with a focus on backend systems and 
 
 B.Tech Computer Science Engineering student at Parul Institute of Technology (2023 – 2027), based in Vadodara, India. Currently seeking Software Engineer and Data Analyst roles.
 
-[Portfolio](https://shubhamchaudhary3200.vercel.app) · [Email](mailto:chaudharyshubham1020@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shubhamchaudharyme)
+[Portfolio](https://shubhxdev.netlify.app/) · [Email](mailto:chaudharyshubham1020@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shubhamchaudharyme)
 
 ---
 
